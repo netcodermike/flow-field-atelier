@@ -17,7 +17,7 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Adjust the seed, number of paths, curvature, or palette. Next seed advances to another deterministic composition. Export saves the current 1000 × 640 PNG.
+Adjust the seed, number of paths, curvature, or palette. Choose **Ribbons** for the layered sine field, **Eddy** for circulation around a seeded center, or **Tidal drift** for bands of changing flow. Next seed advances to another deterministic composition. Export saves the current 1000 × 640 PNG. In a browser, it downloads the file directly.
 
 The field is generated locally using seeded pseudo-random starting positions.
 
