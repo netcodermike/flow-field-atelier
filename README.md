@@ -35,3 +35,11 @@ npm test
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
+
+## Field proofs (browser)
+
+Keep a seed fixed and compare two palettes or flow patterns before exporting.
+
+Choose **Capture A** below the workspace, adjust the controls, then choose **Capture B**. The two snapshots stay fixed while you experiment. Replace B to try another variation. A new A starts a fresh pair. Clear pair discards both without changing the current view. Captures are local to this page and disappear on reload.
+
+![Two captured browser results](docs/comparison.webp)
